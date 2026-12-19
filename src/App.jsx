@@ -6,7 +6,7 @@ import Contact from "./pages/contact";
 import Features from "./pages/features";
 import Feature from "./pages/feature";
 import Home from "./pages/home";
-import Login from "./pages/login";
+import Login from "./pages/Login.jsx";
 import Prices from "./pages/prices";
 import Register from "./pages/register";
 import PageNotFound from "./pages/404";
@@ -33,7 +33,6 @@ import TikTok from "./pages/tiktok";
 import Tumblr from "./pages/tumblr";
 import Twitter from "./pages/twitter";
 import Youtube from "./pages/youtube";
-
 import "../src/styles/App.css";
 import Aparat from "./pages/aparat";
 
